@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5EBDD"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Header -->
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="←  BACK"
+            android:textColor="#76543D"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="25dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Every move\ncounts."
+            android:textColor="#493629"
+            android:textSize="34sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add an activity and celebrate the effort you put in today."
+            android:textColor="#968373"
+            android:textSize="14sp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="28dp"/>
+
+        <!-- Form Card -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFAF2"
+            android:padding="22dp">
+
+            <!-- Activity Type -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="What did you do?"
+                android:textColor="#493629"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+
+            <Spinner
+                android:id="@+id/spinnerActivity"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#B58A68"/>
+
+            <!-- Duration -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="How long did you spend? (minutes)"
+                android:textColor="#493629"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:layout_marginTop="22dp"/>
+
+            <EditText
+                android:id="@+id/edtDuration"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="Enter duration"
+                android:inputType="number"
+                android:padding="12dp"
+                android:textColor="#493629"
+                android:backgroundTint="#B58A68"/>
+
+            <!-- Calories -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Calories burned (kcal)"
+                android:textColor="#493629"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:layout_marginTop="22dp"/>
+
+            <EditText
+                android:id="@+id/edtCalories"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="Enter calories burned"
+                android:inputType="number"
+                android:padding="12dp"
+                android:textColor="#493629"
+                android:backgroundTint="#B58A68"/>
+
+            <!-- Steps -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Steps completed"
+                android:textColor="#493629"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:layout_marginTop="22dp"/>
+
+            <EditText
+                android:id="@+id/edtSteps"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="Enter steps"
+                android:inputType="number"
+                android:padding="12dp"
+                android:textColor="#493629"
+                android:backgroundTint="#B58A68"/>
+
+            <!-- Date -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="When did you do it?"
+                android:textColor="#493629"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:layout_marginTop="22dp"/>
+
+            <TextView
+                android:id="@+id/txtActivityDate"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:gravity="center_vertical"
+                android:text="Select date"
+                android:textColor="#76543D"
+                android:textSize="15sp"
+                android:padding="12dp"
+                android:backgroundTint="#B58A68"/>
+
+        </LinearLayout>
+
+        <!-- Save Button -->
+
+        <Button
+            android:id="@+id/btnSaveActivity"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="SAVE MY ACTIVITY"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:backgroundTint="#76543D"
+            android:layout_marginTop="25dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

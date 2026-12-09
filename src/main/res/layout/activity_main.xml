@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5EBDD"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <!-- Welcome Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="A NEW DAY, A NEW START"
+                    android:textColor="#B58A68"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Ready to make\ntoday count?"
+                    android:textColor="#493629"
+                    android:textSize="30sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:background="#76543D"
+                android:gravity="center"
+                android:text="F"
+                android:textColor="#FFFAF2"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- Welcome Subtitle -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="25dp"
+            android:text="Take it one step at a time. You've got this!"
+            android:textColor="#968373"
+            android:textSize="14sp" />
+
+        <!-- Daily Steps Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#76543D"
+            android:orientation="vertical"
+            android:padding="22dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="YOUR STEPS TODAY"
+                android:textColor="#E8D6C4"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtSteps"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="0"
+                android:textColor="#FFFAF2"
+                android:textSize="38sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="steps taken so far"
+                android:textColor="#E8D6C4"
+                android:textSize="13sp" />
+
+            <ProgressBar
+                android:id="@+id/progressSteps"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="10dp"
+                android:layout_marginTop="20dp"
+                android:max="10000"
+                android:progress="0"
+                android:progressTint="#D9B895"
+                android:progressBackgroundTint="#A88A72" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Daily target: 10,000 steps"
+                android:textColor="#E8D6C4"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+        <!-- Daily Summary Heading -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="14dp"
+            android:text="How your day is going"
+            android:textColor="#493629"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- Calories and Active Time -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- Calories Card -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="125dp"
+                android:layout_marginEnd="7dp"
+                android:layout_weight="1"
+                android:background="#FFFAF2"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ENERGY BURNED"
+                    android:textColor="#968373"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txtCalories"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="0"
+                    android:textColor="#493629"
+                    android:textSize="27sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="calories burned"
+                    android:textColor="#968373"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+
+            <!-- Active Time Card -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="125dp"
+                android:layout_marginStart="7dp"
+                android:layout_weight="1"
+                android:background="#FFFAF2"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ACTIVE TIME"
+                    android:textColor="#968373"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txtDuration"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="0"
+                    android:textColor="#493629"
+                    android:textSize="27sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="minutes of activity"
+                    android:textColor="#968373"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Daily Goal Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:background="#FFFAF2"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="One step closer!"
+                android:textColor="#493629"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="7dp"
+                android:text="You're making progress. Keep going at your own pace."
+                android:textColor="#968373"
+                android:textSize="13sp" />
+
+            <ProgressBar
+                android:id="@+id/progressWeekly"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="9dp"
+                android:layout_marginTop="16dp"
+                android:max="10000"
+                android:progress="0"
+                android:progressTint="#C49A76"
+                android:progressBackgroundTint="#E8DCCF" />
+
+        </LinearLayout>
+
+        <!-- Action Buttons Heading -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="14dp"
+            android:text="What would you like to do?"
+            android:textColor="#493629"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- Add Workout Button -->
+        <Button
+            android:id="@+id/btnAddActivity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#76543D"
+            android:padding="14dp"
+            android:text="+ ADD A WORKOUT"
+            android:textColor="#FFFAF2"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- Activity History Button -->
+        <Button
+            android:id="@+id/btnHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#B58A68"
+            android:padding="14dp"
+            android:text="SEE MY ACTIVITIES"
+            android:textColor="#FFFAF2"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- Weekly Progress Button -->
+        <Button
+            android:id="@+id/btnWeeklyProgress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#76543D"
+            android:padding="14dp"
+            android:text="VIEW WEEKLY PROGRESS"
+            android:textColor="#FFFAF2"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- Footer -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="18dp"
+            android:gravity="center"
+            android:text="Small steps today, stronger habits tomorrow. 🤎"
+            android:textColor="#968373"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+</ScrollView>
